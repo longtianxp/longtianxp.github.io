@@ -84,6 +84,8 @@
   .res h3{ font-size:16px; color:var(--link); }
   .res p{ font-size:13px; color:var(--sub); margin-top:5px; line-height:1.6; }
   .res .tag{ display:inline-block; font-size:11px; background:#fef8e8; border:1px solid #f3d27a; color:#7a5b00; border-radius:4px; padding:1px 6px; margin-top:8px; }
+  .res .acard{ display:block; border:1px solid #e3e6e6; border-radius:8px; padding:16px; }
+  .res audio{ width:100%; margin-top:10px; }
 
   .freebtn.info{ background:#eef2f3; color:#203a43; }
   .reader{ position:fixed; inset:0; background:rgba(10,18,22,.72); display:none; z-index:60; }
@@ -183,6 +185,19 @@
       <a href="https://tv.cctv.com/" target="_blank" rel="noopener"><h3>央视网 · 影视频道</h3><p>央视正版影视、纪录片与综艺免费观看，《舌尖上的中国》等纪录片可完整看。</p><span class="tag">正版 · 纪录片</span></a>
       <a href="https://www.bilibili.com/movie/" target="_blank" rel="noopener"><h3>Bilibili · 电影专区</h3><p>有免费电影与国创、纪录片专区，不少经典国产片可免费观看。</p><span class="tag">免费专区 · 国产经典</span></a>
       <a href="https://www.youtube.com/results?search_query=public+domain+full+movie" target="_blank" rel="noopener"><h3>YouTube · 公版电影</h3><p>搜索 public domain full movie，可找到大量已进入公有领域的经典影片完整版。</p><span class="tag">公版 · 英文</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>🎧 长天听书馆 · 免费有声书</h2>
+    <p class="sub">本站公版书用开源工具 Audiblez（Kokoro 语音）转成的 AI 朗读音频，免费听、不收费。首批《孙子兵法》《道德经》已上线，点开就能听；其余短书随后按批补齐。</p>
+    <div class="res">
+      <div class="acard"><h3>孙子兵法 · 孙武</h3><p>全本 13 章 · 17 分 14 秒 · 中文男声朗读，点下方播放器直接听，也可下载。</p><audio controls preload="none" src="audio/sunzibingfa.m4b"></audio><span class="tag">有声书 · 已上线</span></div>
+      <div class="acard"><h3>道德经 · 老子</h3><p>全本 81 章 · 27 分 57 秒 · 中文男声朗读，点下方播放器直接听，也可下载。</p><audio controls preload="none" src="audio/daodejing.m4b"></audio><span class="tag">有声书 · 已上线</span></div>
+      <a href="https://github.com/santinic/audiblez" target="_blank" rel="noopener"><h3>论语 · 孔子</h3><p>24,783 字 · 20 篇 · EPUB 已备好 · 待生成。</p><span class="tag">有声书 · 待生成</span></a>
+      <a href="https://github.com/santinic/audiblez" target="_blank" rel="noopener"><h3>朝花夕拾 · 鲁迅</h3><p>31,645 字 · 9 篇 · EPUB 已备好 · 待生成。</p><span class="tag">有声书 · 待生成</span></a>
+      <a href="https://github.com/santinic/audiblez" target="_blank" rel="noopener"><h3>孟子 · 孟子</h3><p>45,035 字 · 14 篇 · EPUB 已备好 · 待生成。</p><span class="tag">有声书 · 待生成</span></a>
+      <a href="https://github.com/santinic/audiblez" target="_blank" rel="noopener"><h3>Audiblez · EPUB 转有声书工具</h3><p>开源工具（MIT），把 EPUB 喂进去吐出 M4B 有声书，中文声线 zm_yunyang / zf_xiaoxiao。自己转书：pip install audiblez，再跑 audiblez 书.epub -v zm_yunyang。</p><span class="tag">开源工具 · MIT</span></a>
     </div>
   </section>
 
